@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm Suwat Phaomongkhon 👋
 
-<!--
-**suwat-p/suwat-p** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+An aspiring **Fullstack Developer** and 4th-year Computer Science student from Mahasarakham University. I love building web applications, focusing on clean code and real-time systems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+
+- **Frontend:** Angular, TypeScript, HTML5, CSS3/SCSS
+- **Backend:** .NET Core (C#), Node.js
+- **Languages:** C#, TypeScript, Java, C++
+- **Databases & Tools:** MySQL, Git, Docker, Postman
+
+---
+
+### 🚀 Featured Project
+- 💻 **Buffet Restaurant Management System:** A full-scale system featuring real-time ordering, automated kitchen billing, and an admin dashboard. Built with **Angular** and **.NET Core**.
+
+---
+
+### 📫 Connect with me:
+- 📧 Email: 66011212144@msu.ac.th
+- 💼 LinkedIn: [ใส่ลิงก์ LinkedIn ของคุณถ้ามี]
