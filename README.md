@@ -1,4 +1,4 @@
-# Hi there, I'm Suwat Phaomongkhon 👋
+# Hi there, I'm Suwat Phaomongkon 👋
 
 An aspiring **Fullstack Developer** and 4th-year Computer Science student from Mahasarakham University. I love building web applications, focusing on clean code and real-time systems.
 
@@ -19,5 +19,5 @@ An aspiring **Fullstack Developer** and 4th-year Computer Science student from M
 ---
 
 ### 📫 Connect with me:
-- 📧 Email: 66011212144@msu.ac.th
+- 📧 Email: suwat.paomong@gmail.com
 - 💼 LinkedIn: [ใส่ลิงก์ LinkedIn ของคุณถ้ามี]
