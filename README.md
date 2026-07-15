@@ -20,4 +20,3 @@ An aspiring **Fullstack Developer** and 4th-year Computer Science student from M
 
 ### 📫 Connect with me:
 - 📧 Email: suwat.paomong@gmail.com
-- 💼 LinkedIn: [ใส่ลิงก์ LinkedIn ของคุณถ้ามี]
